@@ -1,0 +1,18 @@
+{% extends 'base.html'%}
+{%block title%}Register page{%endblock%}
+{%block content%}<h1>Register page</h1>
+<form method="post">
+
+{{form.hidden_tag()}}
+<div>
+    <p>{{form.username.label}}{{form.username()}}</p>
+        <p>{{form.email.label}}{{form.email()}}</p>
+            <p>{{form.password.label}}{{form.password()}}</p>
+                <p>{{form.confirm_password.label}}{{form.confirm_password()}}</p>
+                    <p>{{form.submit()}}</p>
+                    
+</div>
+    
+</form>
+
+{%endblock%}
